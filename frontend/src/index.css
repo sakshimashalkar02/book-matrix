@@ -1,0 +1,162 @@
+:root {
+  --brand-primary: #6750a4;
+  --brand-primary-contrast: #ffffff;
+  --brand-surface: #0f172a;
+  --brand-card: #111827;
+  --brand-muted: #94a3b8;
+  --brand-success: #16a34a;
+  --brand-danger: #dc2626;
+  --radius-lg: 14px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 2px 6px rgba(2, 6, 23, 0.25);
+  --shadow-md: 0 10px 25px rgba(2, 6, 23, 0.35);
+}
+
+/* App base */
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #e5e7eb;
+  background:
+    radial-gradient(1000px 600px at -5% -10%, rgba(99, 102, 241, 0.18), transparent 60%),
+    radial-gradient(800px 500px at 110% -20%, rgba(20, 184, 166, 0.18), transparent 60%),
+    linear-gradient(180deg, #0b1020 0%, #0a0f1c 100%);
+}
+
+/* Containers */
+.page-container {
+  padding: 32px 16px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(8px);
+}
+
+.elevated-card {
+  background: var(--brand-card);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero {
+  padding: 56px 0;
+}
+
+.hero-title {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #f8fafc;
+}
+
+.hero-subtitle {
+  color: var(--brand-muted);
+}
+
+/* Forms */
+.form-card {
+  max-width: 520px;
+  margin: 56px auto;
+  padding: 28px;
+}
+
+.form-control, .form-select {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: #e5e7eb !important;
+}
+
+.form-control::placeholder {
+  color: #9ca3af !important;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+  border: none;
+}
+
+.btn-outline-danger {
+  border-color: rgba(220, 38, 38, 0.6);
+  color: #fecaca;
+}
+
+.badge-soft {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: #c7d2fe;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+/* Tables */
+/* Scope table color overrides only inside our themed cards to avoid conflicts */
+.elevated-card .table,
+.glass-card .table {
+  color: #e5e7eb;
+  background-color: transparent;
+}
+
+.elevated-card .table thead th,
+.glass-card .table thead th {
+  color: #cbd5e1;
+  border-bottom-color: rgba(255, 255, 255, 0.08);
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.elevated-card .table tbody td,
+.glass-card .table tbody td {
+  border-color: rgba(255, 255, 255, 0.06);
+}
+
+.elevated-card .table-striped > tbody > tr:nth-of-type(odd) > *,
+.glass-card .table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+.elevated-card .table-hover > tbody > tr:hover > *,
+.glass-card .table-hover > tbody > tr:hover > * {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+/* Improve readability of muted text and labels on dark bg */
+.text-muted {
+  color: var(--brand-muted) !important;
+}
+
+label, .form-label {
+  color: #e2e8f0 !important;
+}
+
+/* Inputs on dark surfaces */
+.form-control, .form-select {
+  color: #e5e7eb !important;
+}
+
+.form-control:disabled, .form-select:disabled {
+  color: #94a3b8 !important;
+}
+
+/* Links */
+a.nav-link, .navbar-brand {
+  color: #e2e8f0 !important;
+}
+
+a.nav-link:hover {
+  color: #ffffff !important;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
